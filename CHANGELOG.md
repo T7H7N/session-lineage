@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+The seating guide now says when to change the model or reasoning setting: after the reset and before seating.
+
 Successor seating now requires the exact handoff file via `--pack` and verifies the closed index row and its event. Rebuild and read the pack after an addendum. Interrupted publication keeps partial files under staging names. The [command guide](tools/TOOLS.md) describes recovery records and exit codes for retained locks.
 
 ## 0.2.0

@@ -35,7 +35,7 @@ The Python commands run locally. The operator assigns the project and opens the 
 
    Close verifies the baton, closed row, matching log event and clean tracked files, then prints the pack's SHA-256. Pack publishes the completed file under an unused name outside the cockpit.
 
-4. The operator opens a fresh conversation or clears the current one using the app's reset control. The incoming owner reads `handoff.txt` in full and checks the feed acceptance condition. If an addendum or request arrived, the outgoing owner commits the change, repeats close and builds a newly named pack. Read that file and pass its name to the seating command.
+4. The operator opens a fresh conversation or clears the current one using the app's reset control. To change the model or reasoning setting for the next generation, do it now, after the reset and before seating ([why](docs/seating.md)). The incoming owner reads `handoff.txt` in full and checks the feed acceptance condition. If an addendum or request arrived, the outgoing owner commits the change, repeats close and builds a newly named pack. Read that file and pass its name to the seating command.
 
    ```console
    python -B tools/seat_min.py seat blog-migration --expect 1 --owner editor --pack handoff.txt
