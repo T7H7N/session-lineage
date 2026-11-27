@@ -1,5 +1,7 @@
 # session-lineage · Handoff between coding sessions
 
+English | [한국어](README.ko.md)
+
 Use this file-based session handoff protocol when a project will pass between several coding sessions. A project folder (the **cockpit**) holds a working note, a journal for each owner's tenure (a **generation**) and an inbox. The **baton** in the outgoing journal gives the next action and its pass condition. A successor can answer a request that arrived before the handoff.
 
 The Python commands run locally. The operator assigns the project and opens the next conversation. An owner alias such as `editor` is a label in a file. The operator confirms who is using it. No app integration or background service is required.
