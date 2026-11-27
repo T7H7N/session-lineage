@@ -149,3 +149,7 @@ python -B examples/two-seat-roundtrip/replay.py review-run
 자리를 맡기 전에 [프로토콜](docs/protocol.md), [착석](docs/seating.md), [재임](docs/tenure.md)을 읽습니다. [마감](docs/closing.md), [폴더 한도](docs/folders.md), [수명 주기](docs/lifecycle.md), [계기](docs/gauges.md)는 해당 결정이 필요할 때 참고합니다. 종료 코드와 파일 점검은 [명령 결과와 복구](tools/TOOLS.md)에 있습니다. CLI는 신뢰할 수 있는 로컬 작성자 한 명을 전제로 합니다. 컨텍스트 전환 확인, 임계값 설정, 커밋은 운영자가 합니다.
 
 세부 문서(`docs/`, `tools/TOOLS.md`, 예제 안내)는 영어로만 제공됩니다.
+
+## 의견 남기기
+
+써 보셨다면 잘 된 점과 걸린 점을 [Discussions](https://github.com/T7H7N/session-lineage/discussions)에 남겨 주세요. 버그는 [Issues](https://github.com/T7H7N/session-lineage/issues)로 알려 주세요.

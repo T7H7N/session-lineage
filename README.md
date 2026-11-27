@@ -143,3 +143,7 @@ python -B examples/two-seat-roundtrip/replay.py review-run
 [Replay the blog migration](examples/REPRODUCE.md) through generation 3. Compare the [incoming pack](examples/incoming-pack.txt) with the [closed request](examples/blog-migration/inbox/closed/feed-check.md). The operator still decides whether to switch the public address.
 
 Before taking ownership, read the [protocol](docs/protocol.md), [seating](docs/seating.md) and [tenure](docs/tenure.md). Consult [closing](docs/closing.md), [folder limits](docs/folders.md), [lifecycle](docs/lifecycle.md) and [gauges](docs/gauges.md) when those decisions arise. See [command outcomes and recovery](tools/TOOLS.md) for exit codes and file checks. The CLI assumes one trusted local writer. The operator confirms the context change, sets thresholds and makes commits.
+
+## Feedback
+
+Tried it? Share what worked and what got in the way in [Discussions](https://github.com/T7H7N/session-lineage/discussions). Use [Issues](https://github.com/T7H7N/session-lineage/issues) for bugs.
