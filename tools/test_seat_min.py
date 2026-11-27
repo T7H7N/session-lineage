@@ -25,7 +25,7 @@ class CockpitTests(unittest.TestCase):
     def setUp(self):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
-        self.base = Path(temp.name)
+        self.base = Path(temp.name).resolve()
         self.root = self.base / "blog-migration"
         self.status = b""
         self.output = self.base / "handoff.txt"

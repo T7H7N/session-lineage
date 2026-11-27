@@ -20,7 +20,7 @@ class InboxTests(unittest.TestCase):
     def setUp(self):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
-        self.base = Path(temp.name)
+        self.base = Path(temp.name).resolve()
         self.writer = self.seat("docs-site", "writer")
         self.review = self.seat("link-audit", "reviewer")
 
