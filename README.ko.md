@@ -35,7 +35,7 @@
 
    close는 배턴, 닫힌 행, 그에 맞는 로그 항목, 추적 파일이 깨끗한지를 확인한 뒤 꾸러미의 SHA-256을 출력합니다. pack은 완성된 파일을 조종석 밖에 아직 쓰이지 않은 이름으로 내놓습니다.
 
-4. 운영자가 새 대화를 열거나, 앱의 초기화 기능으로 지금 대화를 비웁니다. 다음 대에서 모델이나 추론 설정을 바꾸려면 지금, 곧 초기화한 뒤 착석하기 전에 바꿉니다([이유](docs/seating.md)). 들어오는 주인은 `handoff.txt`를 끝까지 읽고 피드 합격 조건을 확인합니다. 그 사이에 추가 기록이나 요청이 도착했다면 물러나는 주인이 변경을 커밋하고 close를 다시 실행한 뒤 새 이름으로 꾸러미를 만듭니다. 그 파일을 읽고 파일 이름을 착석 명령에 넘깁니다.
+4. 운영자가 새 대화를 열거나, 앱의 초기화 기능으로 지금 대화를 비웁니다. 다음 대의 모델이나 추론 설정을 바꾸려면 새 대화를 열거나 기존 대화를 초기화한 뒤, 착석 명령을 실행하기 전에 바꿉니다([이유](docs/seating.md)). 들어오는 주인은 `handoff.txt`를 끝까지 읽고 피드 합격 조건을 확인합니다. 그 사이에 추가 기록이나 요청이 도착했다면 물러나는 주인이 변경을 커밋하고 close를 다시 실행한 뒤 새 이름으로 꾸러미를 만듭니다. 그 파일을 읽고 파일 이름을 착석 명령에 넘깁니다.
 
    ```console
    python -B tools/seat_min.py seat blog-migration --expect 1 --owner editor --pack handoff.txt
@@ -49,16 +49,16 @@
 
 | 프로젝트 | 그 구현에서 배운 것 | session-lineage가 그 문제를 다루는 방식 |
 |---|---|---|
-| [Session Handoff Kit](https://github.com/bens27/session-handoff-kit) | 체크포인트와 재시작 흐름이 재개 전에 소유권과 중복 인수를 확인한다. | 후임은 상주 노트를 끝까지 읽은 뒤, 지명된 자리를 예상 대수로 받는다. |
+| [Session Handoff Kit](https://github.com/bens27/session-handoff-kit) | 체크포인트와 재시작 흐름이 재개 전에 소유권과 중복 인수를 확인한다. | 후임이 상주 노트를 끝까지 읽고 착석을 요청하면, 기록된 현재 대수가 지정한 값과 같을 때 지명된 자리를 이어받는다. |
 | [Claude Sessions](https://github.com/hex/claude-sessions) | 교대 기록이 초기화를 넘어 계보를 보존하고, 들어오는 파일이 대기 중인 세션을 깨울 수 있다. | 새 컨텍스트는 운영자가 시작한다. 배턴, 이후의 추가 기록, 열린 메시지는 폴더에 남아 다음 독자를 기다린다. |
 | [Gas Town](https://github.com/gastownhall/gastown/blob/94cc82289d2ead275a62e1db4ef1d4ada4a1f98e/docs/concepts/identity.md) | 지속되는 역할 신원 덕분에 세션이 바뀌어도 작업을 같은 주소로 찾을 수 있다. | 자리의 폴더가 곧 주소다. 메시지마다 전달 시점의 양쪽 자리와 대수를 기록한다. |
-| [Gas City](https://github.com/gastownhall/gascity/blob/6dce31bbb68e31a95482815050a0ace951be47ce/engdocs/architecture/messaging.md) | 관련 메일을 묶는 것과 메시지의 직계 부모를 가리키는 것은 서로 다른 질문에 답한다. | 회신은 요청 파일 이름 하나를 인용한다. 그 요청을 닫아도 같은 주제의 다른 요청은 열린 채 남는다. |
-| [agent-loom](https://github.com/osteele/agent-loom/blob/c19bc63f2da3e7c563118949893ec98367c9465f/README.md) | 주인 지정과 미결 의무 목록이 모호한 수신자와 밀린 답을 드러낸다. | 보내는 쪽은 이웃 폴더를 바로 지정할 수 있다. 주인 별칭은 점유된 자리 정확히 하나로 풀려야 한다. 수신자마다 자기 처분을 따로 남긴다. |
+| [Gas City](https://github.com/gastownhall/gascity/blob/6dce31bbb68e31a95482815050a0ace951be47ce/engdocs/architecture/messaging.md) | 관련 메일을 한데 묶는 것과 이 회신이 어느 요청에 답하는지 밝히는 것은 별개다. | 회신은 요청 파일 이름 하나를 인용한다. 그 요청을 닫아도 같은 주제의 다른 요청은 열린 채 남는다. |
+| [agent-loom](https://github.com/osteele/agent-loom/blob/c19bc63f2da3e7c563118949893ec98367c9465f/README.md) | 주인 지정과 미결 의무 목록이 모호한 수신자와 밀린 답을 드러낸다. | 보내는 쪽은 이웃 폴더를 바로 지정할 수 있다. 주인 별칭으로 보낼 때는 그 별칭을 쓰는 점유된 자리가 정확히 한 곳이어야 한다. 수신자마다 자기 처분을 따로 남긴다. |
 | [Overstory](https://github.com/jayminwest/overstory/releases) | 릴리스 이력에, 이전 실행의 늦은 완료가 새 실행의 완료로 오인된 사례가 적혀 있다. | 재현 예제는 옛 회신이 도착하기 전에 후속 요청을 열고, 두 처분이 끝날 때까지 그 바이트가 그대로인지 확인한다. |
 | [agent-session-lineage](https://raw.githubusercontent.com/TardisBooo/agent-session-lineage/18ceca22f71596919a1c1e9b7b0864cc7fe381f4/README.md) | 미리보기판이 기존 세션 기록을 읽기 전용으로 색인하고, 기록된 관계와 실험적인 자체 인계를 구분한다. | 여기서는 자리를 받는 행위가 다음 일지와 주인 블록을 쓴다. 별도의 읽기 전용 추적이 회신에서 요청과 양쪽 처분까지 따라간다. |
 | [agent-mailbox](https://api.github.com/repos/mbackschat/agent-mailbox) | 수신자별 색인이 세션을 넘어 메시지 ID로 전달을 추적한다. | 회신은 검토하는 자리에 있는 요청 파일을 이름으로 가리킨다. 요청한 쪽은 양쪽 처분을 모두 확인할 수 있다. |
 
-이 비교는 검토 시점에 열람할 수 있었던 링크된 문서와 소스 리비전을 대상으로 했고, 각 프로젝트를 실제로 운영해 측정한 것은 아닙니다. 인계와 우편함 설명은 [재시작 점검](https://raw.githubusercontent.com/bens27/session-handoff-kit/2509edfa6a6140afa1f3c5a1010a7422c2e31044/skills/session-handoff/hooks/restart_preflight.py), [교대 안내](https://raw.githubusercontent.com/hex/claude-sessions/1bffb839754748f7201ff08678d6ad0549c2115c/skills/rotate/SKILL.md), [전달 프로토콜](https://api.github.com/repos/mbackschat/agent-mailbox/contents/COMMUNICATION.md?ref=725c71806d2ba4dab8d062a1f8683eaa9868fb0f)을 참고했습니다. 조사한 기록에서는, 요청 한 건이 양쪽 주인이 모두 바뀌는 동안 대별 증거와 함께 끝까지 처리된 사례를 찾지 못했습니다. [두 자리 재현 예제](examples/two-seat-roundtrip/REPRODUCE.md)는 독자가 직접 다시 만들어 확인할 수 있는 가상의 주고받기를 제공합니다.
+이 비교는 검토 시점에 열람할 수 있었던 링크된 문서와 소스 리비전을 대상으로 했고, 각 프로젝트를 실제로 운영해 측정한 것은 아닙니다. 인계와 수신함 설명은 [재시작 점검](https://raw.githubusercontent.com/bens27/session-handoff-kit/2509edfa6a6140afa1f3c5a1010a7422c2e31044/skills/session-handoff/hooks/restart_preflight.py), [교대 안내](https://raw.githubusercontent.com/hex/claude-sessions/1bffb839754748f7201ff08678d6ad0549c2115c/skills/rotate/SKILL.md), [전달 프로토콜](https://api.github.com/repos/mbackschat/agent-mailbox/contents/COMMUNICATION.md?ref=725c71806d2ba4dab8d062a1f8683eaa9868fb0f)을 참고했습니다. 조사한 기록에서는, 요청 한 건이 양쪽 주인이 모두 바뀌는 동안 대별 증거와 함께 끝까지 처리된 사례를 찾지 못했습니다. [두 자리 재현 예제](examples/two-seat-roundtrip/REPRODUCE.md)는 독자가 직접 다시 만들어 확인할 수 있는 가상의 주고받기를 제공합니다.
 
 ## 시험이 입증하는 것
 
@@ -100,7 +100,7 @@
 | 본문 바이트 | `test_body_file_identity_survives_hold_and_filing` | CRLF 본문 바이트가 보류와 닫기를 거쳐도 유지된다. 중복 검사는 그 바이트를 거절하고 LF로 바뀐 것은 구별한다. |
 | 복구 | `test_archive_move_failure_can_be_retried` | 보관 이동이 실패하면 열린 메시지가 바이트 그대로 복원된다. 재시도하면 정상 처리된다. |
 | 복구 | `test_archive_recovery_retains_message` | 이동도 복원도 실패하면 원본 메시지와 대기 중인 처분이 확인용으로 보존된다. |
-| 전달 | `test_delivery_cleanup_and_contention` | 수신 쪽이 작업 중이면 전달이 막힌다. 전달 뒤 잠금 해제에 실패하면 적용된 메시지와 남은 잠금을 알린다. |
+| 전달 | `test_delivery_cleanup_and_contention` | 수신 폴더가 잠겨 있으면 메시지를 전달하지 않는다. 전달한 뒤 잠금 해제에 실패하면 전달은 끝났고 잠금이 남았다고 알린다. |
 | 전달 | `test_interrupted_delivery_leaves_final_name_free` | 자식 프로세스가 13바이트를 쓰고 종료된다. 잠금 둘은 남고 수신함의 최종 이름은 비어 있다. |
 
 ## 요청 하나를 두 번의 인계에 걸쳐 따라가기
