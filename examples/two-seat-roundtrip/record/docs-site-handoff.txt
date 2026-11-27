@@ -1,0 +1,39 @@
+# Seat pack
+
+Purpose: handoff (closed)
+Current generation: 1
+Baton source: 1
+Checkpoint SHA-256: 3f6ed76a94a74854d44c15f1fd079f3814d2541dd4d19d1a77a90fdfd27f9ca3
+
+Read the seating and tenure rules before taking ownership.
+
+# docs-site
+
+## Current owner
+Generation: 1
+Owner: writer
+Started: 2032-05-12
+Next owner: publisher
+Method: re-seat after /clear
+Threshold: 55%
+This example uses an adjustable threshold for general work.
+
+## Current work
+Await the reply to guide-links.md. Keep the anchor review separate.
+
+## Owned assets
+None registered.
+
+## Reading list
+Read the entire note, the latest baton, and all open inbox items.
+
+
+# Latest baton
+
+## Baton
+Await the reply to guide-links.md. Keep the anchor review separate.
+
+
+# Open inbox
+
+(Empty.)

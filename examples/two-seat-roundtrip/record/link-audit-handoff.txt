@@ -1,0 +1,48 @@
+# Seat pack
+
+Purpose: handoff (closed)
+Current generation: 1
+Baton source: 1
+Checkpoint SHA-256: 816aef4bcd1d0f5923fa8c76c71458312280c6e697d74600dbfe1540fd20c6ef
+
+Read the seating and tenure rules before taking ownership.
+
+# link-audit
+
+## Current owner
+Generation: 1
+Owner: reviewer
+Started: 2032-05-12
+Next owner: checker
+Method: re-seat after /clear
+Threshold: 55%
+This example uses an adjustable threshold for general work.
+
+## Current work
+Return the recorded observation for guide-links.md.
+
+## Owned assets
+None registered.
+
+## Reading list
+Read the entire note, the latest baton, and all open inbox items.
+
+
+# Latest baton
+
+## Baton
+Return the recorded observation for guide-links.md.
+The guide link resolves to the installation page.
+
+
+# Open inbox
+
+## guide-links.md
+
+# [request] Review the guide link
+Format: inbox/1
+From: docs-site 1
+To: link-audit 1
+Hold: Result awaits review | Successor checks the recorded destination | link-audit
+
+Check the destination of the guide link before publication.

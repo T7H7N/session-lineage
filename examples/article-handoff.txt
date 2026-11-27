@@ -1,0 +1,54 @@
+# Seat pack
+
+Purpose: handoff (closed)
+Current generation: 1
+Baton source: 1
+Checkpoint SHA-256: 8d399a79347631f1b754c692f8ec6a938c704e6e091b469db3fce840d6ea9a96
+
+Read the seating and tenure rules before taking ownership.
+
+# Blog migration
+
+## Current owner
+Generation: 1
+Owner: editor
+Started: 2032-04-07
+Method: re-seat after /clear
+Threshold: 55%
+This example uses an adjustable threshold for general work.
+
+## Purpose and boundary
+Move a fictional garden blog to a static site while preserving its published addresses. This seat owns the inventory, redirect checks and preview notes.
+
+## Current work
+Twelve article paths have matching destinations. Check both feed spellings.
+Only the operator can switch the public address.
+
+## Owned assets
+The editor maintains the manual redirect checklist. There are no scheduled jobs. The preview stays private until the operator authorizes the switch.
+
+## Reading list
+Read the entire note, the latest baton, and all open inbox items.
+
+## Folder map
+Read the [lineage index](lineage/index.md) for journals and events. Open requests live under `inbox/` and dispositions under `inbox/closed/`.
+
+
+# Latest baton
+
+## Baton
+Prepare the feed verification rows and obtain the preview responses.
+
+## After close
+Include the spelling with a trailing slash.
+
+
+# Open inbox
+
+## feed-check.md
+
+# [Request] Verify both feed spellings
+
+Record the initial status, redirect count and final media type for each path.
+Pass if both reach an Atom feed with at most one redirect.
+

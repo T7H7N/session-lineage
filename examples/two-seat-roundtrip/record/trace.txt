@@ -1,0 +1,11 @@
+Reply: guide-result.md | link-audit 2 -> docs-site 2
+Disposition: applied by docs-site 2 | Recorded the guide destination in the working note.
+Request: guide-links.md | docs-site 1 -> link-audit 1
+Disposition: applied by link-audit 2 | Returned the recorded observation in guide-result.md.
+Hold: Result awaits review | Successor checks the recorded destination | link-audit
+Reply: late-copy.md | link-audit 2 -> docs-site 2
+Disposition: read by docs-site 2 | Redelivery of the filed guide result.
+Redelivery: guide-result.md
+Request: guide-links.md | docs-site 1 -> link-audit 1
+Disposition: applied by link-audit 2 | Returned the recorded observation in guide-result.md.
+Hold: Result awaits review | Successor checks the recorded destination | link-audit

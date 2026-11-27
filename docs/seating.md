@@ -1,0 +1,14 @@
+# Record the incoming owner
+
+Read this when a fresh context is ready to take responsibility for a cockpit (the subject's working folder).
+
+| When | Action | Exception or recovery |
+|---|---|---|
+| After the operator clears the conversation | Identify the project folder for the conversation. Verify the machine, outgoing owner and generation. The address can survive a reset while the context changes. | For a newly assigned conversation, use the operator's explicit path. On an ambiguous match or missing local session file, check with the operator. Another machine may own it. |
+| Before any ownership write | Read the **pack**, a single file containing the entire working note, the outgoing journal from its baton through the end, and all open inbox files. Read the protocol, seating and tenure rules. Start with requests and checks. | Use the exact file from the latest close. After an addendum or changed inbox, read the newly generated pack. Follow the reading manifest (a list of required and conditional sources). Without one, open all required references, including prohibitions. Consult older journals as needed. |
+| The state and assignment agree | Pass the file you read to `seat --pack` with the generation you observed. Set the owner and date, open one journal, add one lineage row and one seating event. Inspect the proposed changes before an automated writer applies them. The CLI reads the owner block in the note. For a change of alias, the outgoing owner puts `Next owner: alias` directly below `Started:` and commits it before close. | Without a nomination, the current alias continues after reset. A nomination is consumed on success. In a system with a separate state record, reconcile any missing or inconsistent state before editing its mirror. |
+| The write succeeds | Acknowledge rules actually read, update the session title and verify access. Inspect workers and reminders before restarting them. Check the scheduler itself. | Check whether your scheduler survives a session change and whether its timer still has an owner. |
+| Open work remains | Resolve requests or record what must happen before work can resume. Report the generation and begin the next authorized action from the baton. | Leave a decision with the operator when only they can make it. |
+| A write fails | Compare header, journal, index and pending changes with the last commit. Read the [exit status and recovery steps](../tools/TOOLS.md) before releasing any leftover lock. If only the commit failed, complete that commit. | Stop on partial or ambiguous state. A repeated request in the old context leaves the generation in place. If a journal was lost, label any reconstruction with its actual writer and supporting evidence. |
+
+Use the same checkout policy for the outgoing and incoming files. A change from CRLF to LF changes the pack bytes. If the successor uses a different checkout, verify the revision there and build and read a new pack before seating.
