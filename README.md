@@ -1,21 +1,33 @@
-# ![session-lineage · Handoff between coding sessions](docs/assets/banner.svg)
+<h1><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner.svg">
+  <img src="docs/assets/banner-light.svg" alt="session-lineage · Handoff between coding sessions">
+</picture></h1>
 
 Carry unfinished work from one session to the next with a file-based handoff.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-32705E?style=flat)](LICENSE) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-32705E?style=flat) [![Tests on main](https://img.shields.io/github/actions/workflow/status/T7H7N/session-lineage/tests.yml?branch=main&label=tests&style=flat)](https://github.com/T7H7N/session-lineage/actions/workflows/tests.yml)
 
+**[Get started](#reach-generation-2-in-your-repository)**　·　English · [한국어](README.ko.md)
+
 ### What it solves
 
-- Keep the working note and pending requests with the project.
-- Close the outgoing generation against a committed handoff.
-- Let the next owner check the baton and take the seat.
+<table>
+<tr>
+  <td width="33%" valign="top"><img src="docs/assets/feature-1.svg" width="30" alt=""><br><strong>Working note</strong><br>Keep the working note and pending requests with the project.</td>
+  <td width="33%" valign="top"><img src="docs/assets/feature-2.svg" width="30" alt=""><br><strong>Committed baton</strong><br>Close the outgoing generation against a committed handoff.</td>
+  <td width="33%" valign="top"><img src="docs/assets/feature-3.svg" width="30" alt=""><br><strong>Next owner</strong><br>Let the next owner check the baton and take the seat.</td>
+</tr>
+</table>
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/assets/workflow-compact.svg">
   <img src="docs/assets/workflow.svg" alt="Outgoing session, committed handoff pack, and incoming session; open requests travel with the note.">
 </picture>
 
-**[Get started](#reach-generation-2-in-your-repository)**　·　English · [한국어](README.ko.md)
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/assets/usage-compact.svg">
+  <img src="docs/assets/usage.svg" alt="Terminal session initializing a project and seating its first owner.">
+</picture>
 
 Use this file-based session handoff protocol when a project will pass between several coding sessions. A project folder (the **cockpit**) holds a working note, a journal for each owner's tenure (a **generation**) and an inbox. The **baton** in the outgoing journal gives the next action and its pass condition. A successor can answer a request that arrived before the handoff.
 

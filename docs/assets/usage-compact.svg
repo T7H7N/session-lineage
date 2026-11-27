@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="485" viewBox="0 0 390 485" role="img" aria-labelledby="title desc" xml:lang="en"><title id="title">Create a project and seat its first owner</title><desc id="desc">$ python -B tools/seat_min.py init blog-migration. Output: Created blog-migration. $ python -B tools/seat_min.py seat blog-migration --expect 0 --owner editor. Output: Seated generation 1.</desc><rect width="390" height="485" fill="#f6f5f1"/><rect width="5" height="485" fill="#172529"/><path d="M17 44H374" stroke="#172529"/>
+<text x="17" y="30" font-family="Consolas, 'Liberation Mono', monospace" font-size="14" fill="#172529" font-weight="700">SESSION LINEAGE  /  TERMINAL</text>
+<text x="17" y="86" font-family="Georgia, serif" font-size="30" fill="#172529">Create a project and</text>
+<text x="17" y="119" font-family="Georgia, serif" font-size="30" fill="#172529">seat its first owner</text>
+<rect x="13" y="140" width="364" height="271" fill="#192d2b"/><rect x="13" y="140" width="4" height="271" fill="#79bb9e"/>
+<text x="26" y="170" font-family="Consolas, 'Liberation Mono', monospace" font-size="15" fill="#edf4ed">$ python -B tools/seat_min.py</text>
+<text x="44" y="193" font-family="Consolas, 'Liberation Mono', monospace" font-size="15" fill="#edf4ed">init blog-migration</text>
+<text x="26" y="228" font-family="Consolas, 'Liberation Mono', monospace" font-size="18" fill="#a7e0c0" font-weight="700">Created blog-migration.</text>
+<path d="M27 252H363" stroke="#47645e"/>
+<text x="26" y="282" font-family="Consolas, 'Liberation Mono', monospace" font-size="15" fill="#edf4ed">$ python -B tools/seat_min.py</text>
+<text x="44" y="305" font-family="Consolas, 'Liberation Mono', monospace" font-size="15" fill="#edf4ed">seat blog-migration</text>
+<text x="44" y="328" font-family="Consolas, 'Liberation Mono', monospace" font-size="15" fill="#edf4ed">--expect 0 --owner editor</text>
+<text x="26" y="377" font-family="Consolas, 'Liberation Mono', monospace" font-size="18" fill="#a7e0c0" font-weight="700">Seated generation 1.</text>
+<text x="17" y="444" font-family="Arial, sans-serif" font-size="16" fill="#486065">--expect 0 checks that the project has</text>
+<text x="17" y="465" font-family="Arial, sans-serif" font-size="16" fill="#486065">no seated generation yet.</text>
+</svg>

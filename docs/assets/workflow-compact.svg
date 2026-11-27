@@ -1,1 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="416" height="204" viewBox="0 0 416 204" role="img" aria-labelledby="title desc"><title id="title">session-lineage workflow</title><desc id="desc">Outgoing session, committed handoff pack, and incoming session; open requests travel with the note.</desc><g font-family="Segoe UI, Helvetica, Arial, sans-serif"><rect x="0" y="0" width="416" height="204" rx="14" fill="#101B2C" stroke="none"/><rect x="13" y="11" width="390" height="56" rx="9" fill="#1A293C" stroke="#3C4D60"/><g transform="translate(36 39)"><path d="M-8 -11h12l5 5v17H-8z M4 -11v6h5 M-4 0h8 M-4 5h6" fill="none" stroke="#87DFC8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g><text x="60" y="35" font-size="18" fill="#F3F6F8" font-weight="650" >Outgoing session</text><text x="60" y="55" font-size="14" fill="#CED9E3" font-weight="400" >Keep the working note and open requests.</text><path d="M36 68 v4" fill="none" stroke="#87DFC8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><rect x="13" y="73" width="390" height="56" rx="9" fill="#1A293C" stroke="#3C4D60"/><g transform="translate(36 101)"><path d="M-10 -6l10 -5 10 5v13l-10 5 -10 -5z M-10 -6l10 5 10 -5 M0 -1v13" fill="none" stroke="#87DFC8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g><text x="60" y="97" font-size="18" fill="#F3F6F8" font-weight="650" >Handoff pack</text><text x="60" y="117" font-size="14" fill="#CED9E3" font-weight="400" >Commit the baton and prepare the pack.</text><path d="M36 130 v4" fill="none" stroke="#87DFC8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><rect x="13" y="135" width="390" height="56" rx="9" fill="#1A293C" stroke="#3C4D60"/><g transform="translate(36 163)"><path d="M-10 0l6 6 13 -14" fill="none" stroke="#87DFC8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g><text x="60" y="159" font-size="18" fill="#F3F6F8" font-weight="650" >Incoming session</text><text x="60" y="179" font-size="14" fill="#CED9E3" font-weight="400" >Read the pack and verify the seat.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="820" viewBox="0 0 400 820" role="img" aria-labelledby="title desc" xml:lang="en"><title id="title">The files behind three generations of a blog migration</title><desc id="desc">A project tree holds cockpit.md, the lineage index and journals, and the inbox. Generation one closes with an open feed check. Generation two holds it and passes a committed handoff pack. Generation three checks the two feed paths and files the request.</desc>
+<rect x="0" y="0" width="400" height="1300" fill="#f6f5f1" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="8" height="1300" fill="#196659" stroke="none" stroke-width="1"/>
+<line x1="28" y1="53" x2="374" y2="53" stroke="#196659" stroke-width="1"/>
+<text x="28" y="36" font-family="Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#196659" letter-spacing="1.2">SESSION LINEAGE  /  BLOG MIGRATION</text>
+<text x="28" y="100" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="400" fill="#172529">A handoff in files</text>
+<text x="28" y="138" font-family="Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#196659">PROJECT DIRECTORY</text>
+<path d="M30 162h8l3 3h12v15h-23z" stroke="#196659" stroke-width="1.7" fill="#e2ece5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="176" font-family="Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="700" fill="#172529">blog-migration/</text>
+<line x1="42" y1="186" x2="42" y2="364" stroke="#196659" stroke-width="1.6"/>
+<line x1="42" y1="212" x2="64" y2="212" stroke="#196659" stroke-width="1.6"/>
+<line x1="42" y1="252" x2="64" y2="252" stroke="#196659" stroke-width="1.6"/>
+<line x1="42" y1="364" x2="64" y2="364" stroke="#196659" stroke-width="1.6"/>
+<text x="72" y="218" font-family="Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="400" fill="#172529">cockpit.md</text>
+<text x="72" y="257" font-family="Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="400" fill="#172529">lineage/</text>
+<text x="72" y="371" font-family="Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="400" fill="#172529">inbox/</text>
+<line x1="76" y1="268" x2="76" y2="325" stroke="#196659" stroke-width="1.4"/>
+<line x1="76" y1="289" x2="94" y2="289" stroke="#196659" stroke-width="1.4"/>
+<text x="102" y="295" font-family="Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="400" fill="#172529">index.md</text>
+<line x1="76" y1="323" x2="94" y2="323" stroke="#196659" stroke-width="1.4"/>
+<text x="102" y="329" font-family="Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="400" fill="#172529">generation-N.md</text>
+<line x1="28" y1="386" x2="372" y2="386" stroke="#bec9c5" stroke-width="1"/>
+<text x="28" y="420" font-family="Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#196659">RECORDED SUCCESSION</text>
+<line x1="47" y1="463" x2="47" y2="689" stroke="#196659" stroke-width="3"/>
+<circle cx="47" cy="461" r="8" fill="#f6f5f1" stroke="#196659" stroke-width="3"/>
+<text x="72" y="467" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700" fill="#172529">Generation 1</text>
+<text x="72" y="494" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#172529">Close the first journal.</text>
+<text x="72" y="516" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#172529">The feed request stays open.</text>
+<circle cx="47" cy="574" r="8" fill="#f6f5f1" stroke="#196659" stroke-width="3"/>
+<text x="72" y="580" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700" fill="#172529">Generation 2</text>
+<text x="72" y="607" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#172529">Hold the request for preview data.</text>
+<text x="72" y="629" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#172529">Pack the note, baton and</text>
+<text x="72" y="650" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#172529">open request.</text>
+<circle cx="47" cy="687" r="8" fill="#196659" stroke="#196659" stroke-width="3"/>
+<circle cx="47" cy="687" r="2.5" fill="#f6f5f1" stroke="none" stroke-width="1"/>
+<text x="72" y="693" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700" fill="#172529">Generation 3</text>
+<text x="72" y="720" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#172529">Check both feed paths.</text>
+<text x="72" y="742" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#172529">Record the result and file the request.</text>
+<line x1="28" y1="774" x2="372" y2="774" stroke="#bec9c5" stroke-width="1"/>
+<text x="28" y="797" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#486065">Only the operator switches the public address.</text>
+</svg>

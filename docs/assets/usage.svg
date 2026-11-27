@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="446" viewBox="0 0 860 446" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Create a project and seat its first owner</title>
+<desc id="desc">Two commands and their actual output. python -B tools/seat_min.py init blog-migration prints Created blog-migration. Then python -B tools/seat_min.py seat blog-migration --expect 0 --owner editor prints Seated generation 1.</desc>
+<rect width="860" height="446" fill="#f6f5f1"/>
+<rect width="8" height="446" fill="#172529"/>
+<line x1="28" y1="53" x2="834" y2="53" stroke="#172529"/>
+<text x="28" y="36" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#172529" letter-spacing="1.2">SESSION LINEAGE  /  TERMINAL</text>
+<text x="28" y="101" font-family="Georgia, serif" font-size="36" fill="#172529">Create a project and seat its first owner</text>
+<rect x="28" y="132" width="804" height="247" fill="#192d2b"/>
+<rect x="28" y="132" width="5" height="247" fill="#79bb9e"/>
+<g font-family="Consolas, 'Liberation Mono', monospace">
+<text x="49" y="170" font-size="21" fill="#edf4ed">$ python -B tools/seat_min.py init blog-migration</text>
+<text x="49" y="210" font-weight="700" font-size="23" fill="#a7e0c0">Created blog-migration.</text>
+<line x1="49" y1="233" x2="809" y2="233" stroke="#47645e"/>
+<text x="49" y="273" font-size="21" fill="#edf4ed">$ python -B tools/seat_min.py seat blog-migration</text>
+<text x="75" y="305" font-size="21" fill="#edf4ed">--expect 0 --owner editor</text>
+<text x="49" y="348" font-weight="700" font-size="23" fill="#a7e0c0">Seated generation 1.</text>
+</g>
+<text x="29" y="415" font-family="Consolas, monospace" font-size="18" font-weight="700" fill="#196659">--expect 0</text>
+<text x="166" y="415" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#172529">checks that the project has no seated generation yet.</text>
+</svg>

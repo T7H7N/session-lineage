@@ -1,14 +1,23 @@
-# ![session-lineage · 코딩 세션 사이의 인계](docs/assets/banner.svg)
+<h1><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner.svg">
+  <img src="docs/assets/banner-light.svg" alt="session-lineage · 코딩 세션 사이의 인계">
+</picture></h1>
 
 긴 작업을 여러 세션이 이어받도록 노트와 수신함을 파일로 인계합니다.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-32705E?style=flat)](LICENSE) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-32705E?style=flat) [![Tests on main](https://img.shields.io/github/actions/workflow/status/T7H7N/session-lineage/tests.yml?branch=main&label=tests&style=flat)](https://github.com/T7H7N/session-lineage/actions/workflows/tests.yml)
 
+**[바로 시작](#내-저장소에서-2대까지-가-보기)**　·　[English](README.md) · 한국어
+
 ### 무엇을 해결하나요?
 
-- 작업 노트와 미결 요청을 프로젝트에 함께 보관합니다.
-- 이전 대를 마감할 때 커밋한 인계 기록을 대조합니다.
-- 후임은 배턴을 확인한 뒤 자리를 이어받습니다.
+<table>
+<tr>
+  <td width="33%" valign="top"><img src="docs/assets/feature-1.svg" width="30" alt=""><br><strong>작업 노트</strong><br>작업 노트와 미결 요청을 프로젝트에 함께 보관합니다.</td>
+  <td width="33%" valign="top"><img src="docs/assets/feature-2.svg" width="30" alt=""><br><strong>인계 기록</strong><br>이전 대를 마감할 때 커밋한 인계 기록을 대조합니다.</td>
+  <td width="33%" valign="top"><img src="docs/assets/feature-3.svg" width="30" alt=""><br><strong>다음 담당자</strong><br>후임은 배턴을 확인한 뒤 자리를 이어받습니다.</td>
+</tr>
+</table>
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/assets/workflow-compact.svg">
@@ -17,7 +26,12 @@
 
 이전 담당자의 기록과 미결 요청을 인계 꾸러미에 담고, 후임이 이를 확인한 뒤 자리를 맡습니다.
 
-**[바로 시작](#내-저장소에서-2대까지-가-보기)**　·　[English](README.md) · 한국어
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/assets/usage-compact.svg">
+  <img src="docs/assets/usage.svg" alt="프로젝트를 만들고 첫 담당자를 등록하는 터미널 예시.">
+</picture>
+
+프로젝트 폴더를 만든 뒤 첫 담당자를 등록하면 1대 착석 결과가 출력됩니다.
 
 한 프로젝트를 여러 코딩 세션이 차례로 이어받을 때 쓰는 파일 기반 인계 프로토콜입니다. 프로젝트 폴더(**조종석**, cockpit)에는 작업 노트, 주인이 맡은 기간(**대**, generation)마다 한 권씩 쌓이는 일지, 수신함이 들어 있습니다. 물러나는 대의 일지에 적는 **배턴**(baton)은 다음에 할 일과 그 합격 조건을 알려 줍니다. 후임은 인계 전에 도착한 요청에도 답할 수 있습니다.
 
