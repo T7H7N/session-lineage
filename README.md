@@ -33,6 +33,12 @@ Use this file-based session handoff protocol when a project will pass between se
 
 The Python commands run locally. The operator assigns the project and opens the next conversation. An owner alias such as `editor` is a label in a file. The operator confirms who is using it. No app integration or background service is required.
 
+## Compatibility
+
+- **Built with.** Written and used in Claude Code (the desktop app's Code tab and the CLI). The two test suites run in CI on Ubuntu and Windows with Python 3.10 through 3.13.
+- **Independent of the agent tool.** `tools/seat_min.py`, `tools/inbox_min.py` and the replay scripts use only the Python standard library, and the handoff checks call Git. They work on plain files and read no hook event, session log or session ID from any agent tool. The protocol in `docs/` describes the operator's steps in general terms.
+- **Left to you.** Starting or clearing a conversation, changing the model setting and reading a context meter depend on your app. This repository contains no hooks or adapters for Claude Code, Codex or any other agent tool.
+
 ## Reach generation 2 in your repository
 
 **Five-minute start.** Copy the release contents into an empty writable folder and open a terminal there. In PowerShell or a POSIX shell, make sure `python` starts Python 3.10 or later. Step 1 needs only Python. Use fresh names for the project and handoff file.
